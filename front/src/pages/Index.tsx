@@ -1,3 +1,4 @@
+import { useParams } from 'react-router-dom';
 import Header from '@/components/Header';
 import {
   ProductGallery,
@@ -10,7 +11,10 @@ import {
 import { useProduct } from '@/hooks/products';
 
 const Index = () => {
-  const { product, loading, error } = useProduct('MLA123456789');
+  const { productId } = useParams<{ productId: string }>();
+  // Si no hay productId en la URL, usar uno por defecto
+  const id = productId || 'MLA123456789';
+  const { product, loading, error } = useProduct(id);
 
   if (loading) {
     return <ProductSkeleton />;

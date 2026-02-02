@@ -1,0 +1,142 @@
+[
+  {
+    "id": "MLA123456789",
+    "title": "Samsung Galaxy A55 5G Dual SIM 256 GB azul oscuro 8 GB RAM",
+    "price": 439000,
+    "original_price": 599990,
+    "discount": 27,
+    "currency": "ARS",
+    "condition": "new",
+    "sold_quantity": 500,
+    "stock": 50,
+    "available_quantity": 50,
+    "rating": 4.7,
+    "review_count": 210,
+    "images": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_123456-MLA123456789012_456789-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_123457-MLA123456789013_456790-F.webp"
+    ],
+    "color": "Azul oscuro",
+    "color_options": ["#1a1a2e", "#d1d5db", "#581c87"],
+    "seller": {
+      "id": "SELL123",
+      "name": "Samsung",
+      "is_official": true,
+      "logo": "https://http2.mlstatic.com/samsung-logo.jpg",
+      "sales": "+500mil",
+      "followers": "+5mil",
+      "products": "+1000",
+      "reputation": "platinum",
+      "rating": 4.9
+    },
+    "shipping": {
+      "free": true,
+      "estimated_delivery": "Llega gratis mañana",
+      "full": true
+    },
+    "description": "El Samsung Galaxy A55 5G combina un diseño elegante con potencia de última generación. Cuenta con una pantalla Super AMOLED de 6.6 pulgadas, procesador Exynos 1480, 8GB de RAM y 256GB de almacenamiento. Su cámara triple de 50MP + 12MP + 5MP captura fotos profesionales.",
+    "features": [
+      "Memoria RAM: 8 GB.",
+      "Dispositivo desbloqueado para que elijas la compañía telefónica que prefieras.",
+      "Compatible con redes 5G.",
+      "Pantalla Super AMOLED de 6.6\".",
+      "Tiene 3 cámaras traseras de 50Mpx/12Mpx/5Mpx.",
+      "Cámara frontal de 32Mpx."
+    ],
+    "category": "Celulares y Smartphones",
+    "category_rank": 15,
+    "is_bestseller": true
+  },
+  {
+    "id": "MLA987654321",
+    "title": "Sony WH-1000XM5 Auriculares Inalámbricos Noise Cancelling Negro",
+    "price": 459999,
+    "original_price": 599999,
+    "discount": 23,
+    "currency": "ARS",
+    "condition": "new",
+    "sold_quantity": 1200,
+    "stock": 30,
+    "available_quantity": 30,
+    "rating": 4.8,
+    "review_count": 450,
+    "images": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_987654-MLA987654321098_765432-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_987655-MLA987654321099_765433-F.webp"
+    ],
+    "color": "Negro",
+    "color_options": ["#000000", "#C0C0C0"],
+    "seller": {
+      "id": "SELL456",
+      "name": "Sony Store Oficial",
+      "is_official": true,
+      "logo": "https://http2.mlstatic.com/sony-logo.jpg",
+      "sales": "+200mil",
+      "followers": "+10mil",
+      "products": "+500",
+      "reputation": "platinum",
+      "rating": 4.8
+    },
+    "shipping": {
+      "free": true,
+      "estimated_delivery": "Llega gratis en 48hs",
+      "full": true
+    },
+    "description": "Los Sony WH-1000XM5 son los auriculares con cancelación de ruido más avanzados del mercado. Ofrecen 30 horas de batería, sonido Hi-Res Audio, y un diseño ultraligero con almohadillas de espuma viscoelástica para máximo confort.",
+    "features": [
+      "Cancelación de ruido líder en la industria.",
+      "30 horas de duración de batería.",
+      "Sonido Hi-Res Audio de alta calidad.",
+      "Conectividad Bluetooth 5.2.",
+      "Carga rápida: 3 minutos = 3 horas de reproducción.",
+      "Compatibles con asistentes de voz."
+    ],
+    "category": "Audio",
+    "category_rank": 5,
+    "is_bestseller": true
+  },
+  {
+    "id": "MLA555666777",
+    "title": "Notebook Dell Inspiron 15 3525 Ryzen 5 8gb 512gb SSD Plata",
+    "price": 699999,
+    "currency": "ARS",
+    "condition": "new",
+    "sold_quantity": 89,
+    "stock": 15,
+    "available_quantity": 15,
+    "rating": 4.5,
+    "review_count": 120,
+    "images": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_555666-MLA555666777888_999000-F.webp"
+    ],
+    "color": "Plata",
+    "seller": {
+      "id": "SELL789",
+      "name": "Dell Computación",
+      "is_official": false,
+      "logo": "https://http2.mlstatic.com/dell-logo.jpg",
+      "sales": "+50mil",
+      "followers": "+2mil",
+      "products": "+200",
+      "reputation": "gold",
+      "rating": 4.6
+    },
+    "shipping": {
+      "free": false,
+      "estimated_delivery": "Llega en 5-7 días hábiles",
+      "full": false
+    },
+    "description": "La Dell Inspiron 15 3525 es una laptop versátil con procesador AMD Ryzen 5 5500U, 8GB de RAM DDR4 y SSD de 512GB. Pantalla Full HD de 15.6 pulgadas, ideal para trabajo y entretenimiento. Incluye Windows 11 Home preinstalado.",
+    "features": [
+      "Procesador AMD Ryzen 5 5500U.",
+      "8GB RAM DDR4.",
+      "SSD 512GB.",
+      "Pantalla Full HD 15.6\".",
+      "Windows 11 Home.",
+      "Wi-Fi 6 y Bluetooth 5.0."
+    ],
+    "category": "Notebooks",
+    "category_rank": 45,
+    "is_bestseller": false
+  }
+]

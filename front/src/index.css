@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* MercadoLibre-inspired design system */
+    --background: 0 0% 92%; /* #EBEBEB light grey page background */
+    --foreground: 210 11% 15%; /* Dark text */
+
+    --card: 0 0% 100%; /* White cards */
+    --card-foreground: 210 11% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 11% 15%;
+
+    --primary: 210 11% 15%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 210 11% 15%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 210 10% 45%;
+
+    --accent: 210 20% 96%;
+    --accent-foreground: 210 11% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 214 97% 59%;
+
+    --radius: 0.375rem;
+
+    /* MercadoLibre brand colors */
+    --header: 51 100% 50%; /* #FFE600 yellow */
+    --header-foreground: 210 11% 15%;
+    --header-logo: 214 97% 59%;
+    --header-logo-foreground: 0 0% 100%;
+
+    /* Action colors */
+    --primary-action: 214 97% 59%; /* #3483FA blue */
+    --primary-action-foreground: 0 0% 100%;
+    --secondary-action: 214 97% 95%; /* Light blue */
+    --secondary-action-foreground: 214 97% 50%;
+
+    /* Status colors */
+    --shipping: 145 63% 42%; /* Green for shipping */
+    --success: 145 63% 42%;
+    --warning: 45 93% 47%;
+    --discount: 145 70% 40%; /* Green for discount */
+    
+    /* Badge colors */
+    --badge-bestseller: 24 100% 50%; /* Orange for bestseller */
+    --badge-bestseller-foreground: 0 0% 100%;
+    
+    /* Full badge */
+    --full-badge: 145 80% 35%;
+    --full-badge-foreground: 0 0% 100%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 220 13% 10%;
+    --foreground: 210 20% 96%;
+
+    --card: 220 13% 14%;
+    --card-foreground: 210 20% 96%;
+
+    --popover: 220 13% 14%;
+    --popover-foreground: 210 20% 96%;
+
+    --primary: 210 20% 96%;
+    --primary-foreground: 220 13% 10%;
+
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 210 20% 96%;
+
+    --muted: 220 13% 18%;
+    --muted-foreground: 210 10% 60%;
+
+    --accent: 220 13% 18%;
+    --accent-foreground: 210 20% 96%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 22%;
+    --input: 220 13% 22%;
+    --ring: 214 97% 59%;
+
+    --header: 51 100% 50%;
+    --header-foreground: 210 11% 15%;
+    --header-logo: 214 97% 59%;
+    --header-logo-foreground: 0 0% 100%;
+
+    --primary-action: 214 97% 59%;
+    --primary-action-foreground: 0 0% 100%;
+    --secondary-action: 214 40% 20%;
+    --secondary-action-foreground: 214 97% 70%;
+
+    --shipping: 145 63% 42%;
+    --success: 145 63% 42%;
+    --warning: 45 93% 47%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

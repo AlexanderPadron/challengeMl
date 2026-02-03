@@ -1,12 +1,16 @@
+import { useState } from 'react';
 import { Heart, Star, Check } from 'lucide-react';
 import { Product } from '@/hooks/products';
 import { formatCurrency, formatInstallments } from '@/utils';
+import PaymentModal from '@/components/PaymentModal';
 
 interface ProductInfoProps {
   product: Product;
 }
 
 export const ProductInfo = ({ product }: ProductInfoProps) => {
+  const [isPaymentModalOpen, setIsPaymentModalOpen] = useState(false);
+
   return (
     <div className="space-y-4">
       {/* Official Store Link */}
@@ -93,9 +97,12 @@ export const ProductInfo = ({ product }: ProductInfoProps) => {
           {formatInstallments(product.price, 12)}{' '}
           <span className="text-[hsl(var(--discount))]">sin interés</span>
         </p>
-        <a href="#" className="text-sm text-primary-action hover:underline">
+        <button
+          onClick={() => setIsPaymentModalOpen(true)}
+          className="text-sm text-primary-action hover:underline"
+        >
           Ver los medios de pago
-        </a>
+        </button>
       </div>
 
       {/* Color Selector */}
@@ -133,6 +140,12 @@ export const ProductInfo = ({ product }: ProductInfoProps) => {
           Ver características
         </a>
       </div>
+
+      {/* Payment Modal */}
+      <PaymentModal
+        isOpen={isPaymentModalOpen}
+        onClose={() => setIsPaymentModalOpen(false)}
+      />
     </div>
   );
 };

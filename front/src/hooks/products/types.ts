@@ -1,3 +1,8 @@
+export interface Characteristic {
+  label: string;
+  value: string;
+}
+
 export interface Product {
   id: string;
   title: string;
@@ -21,6 +26,7 @@ export interface Product {
   category: string;
   categoryRank?: number;
   isBestseller?: boolean;
+  characteristics?: Characteristic[];
 }
 
 export interface Seller {

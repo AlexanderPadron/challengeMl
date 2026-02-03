@@ -129,6 +129,9 @@ async def get_all_products() -> List[ProductResponse]:
             category=product.category,
             category_rank=product.category_rank,
             is_bestseller=product.is_bestseller,
+            characteristics=[c.model_dump() for c in product.characteristics]
+            if product.characteristics
+            else None,
         )
         for product in products
     ]
@@ -198,4 +201,7 @@ async def get_product(product_id: str) -> ProductResponse:
         category=product.category,
         category_rank=product.category_rank,
         is_bestseller=product.is_bestseller,
+        characteristics=[c.model_dump() for c in product.characteristics]
+        if product.characteristics
+        else None,
     )

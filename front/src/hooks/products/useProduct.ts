@@ -89,6 +89,7 @@ const transformApiProduct = (apiProduct: any): Product => {
     category: apiProduct.category,
     categoryRank: apiProduct.category_rank,
     isBestseller: apiProduct.is_bestseller,
+    characteristics: apiProduct.characteristics,
   };
 };
 

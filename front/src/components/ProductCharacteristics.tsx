@@ -1,22 +1,25 @@
-const characteristics = [
-  { label: "Marca", value: "Samsung" },
-  { label: "Modelo", value: "Galaxy A55 5G" },
-  { label: "Capacidad", value: "256 GB" },
-  { label: "Memoria RAM", value: "8 GB" },
-  { label: "Color", value: "Azul oscuro" },
-  { label: "Tipo de pantalla", value: "Super AMOLED" },
-  { label: "Tamaño de pantalla", value: "6.6 pulgadas" },
-  { label: "Resolución", value: "2340 x 1080 (FHD+)" },
-  { label: "Cámara principal", value: "50 MP + 12 MP + 5 MP" },
-  { label: "Cámara frontal", value: "32 MP" },
-  { label: "Batería", value: "5000 mAh" },
-  { label: "Sistema operativo", value: "Android 14" },
-  { label: "Procesador", value: "Exynos 1480" },
-  { label: "Conectividad", value: "5G, WiFi 6, Bluetooth 5.3, NFC" },
-  { label: "Resistencia", value: "IP67" },
-];
+import { Product } from '@/hooks/products';
 
-const ProductCharacteristics = () => {
+interface ProductCharacteristicsProps {
+  product: Product;
+}
+
+const ProductCharacteristics = ({ product }: ProductCharacteristicsProps) => {
+  // Si el producto tiene characteristics del API, usarlas
+  // Si no, mostrar mensaje o usar datos por defecto
+  const characteristics = product.characteristics || [];
+
+  if (characteristics.length === 0) {
+    return (
+      <section className="py-8 border-t border-border">
+        <h2 className="text-2xl font-semibold text-foreground mb-6">
+          Características del producto
+        </h2>
+        <p className="text-muted-foreground">No hay características disponibles para este producto.</p>
+      </section>
+    );
+  }
+
   return (
     <section className="py-8 border-t border-border">
       <h2 className="text-2xl font-semibold text-foreground mb-6">

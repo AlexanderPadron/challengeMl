@@ -16,7 +16,9 @@
       "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1512054502232-10a0a035d672?w=600&h=600&fit=crop"
     ],
     "color": "Azul oscuro",
     "color_options": ["#1a1a2e", "#d1d5db", "#581c87"],
@@ -45,6 +47,23 @@
       "Tiene 3 cámaras traseras de 50Mpx/12Mpx/5Mpx.",
       "Cámara frontal de 32Mpx."
     ],
+    "characteristics": [
+      { "label": "Marca", "value": "Samsung" },
+      { "label": "Modelo", "value": "Galaxy A55 5G" },
+      { "label": "Capacidad", "value": "256 GB" },
+      { "label": "Memoria RAM", "value": "8 GB" },
+      { "label": "Color", "value": "Azul oscuro" },
+      { "label": "Tipo de pantalla", "value": "Super AMOLED" },
+      { "label": "Tamaño de pantalla", "value": "6.6 pulgadas" },
+      { "label": "Resolución", "value": "2340 x 1080 (FHD+)" },
+      { "label": "Cámara principal", "value": "50 MP + 12 MP + 5 MP" },
+      { "label": "Cámara frontal", "value": "32 MP" },
+      { "label": "Batería", "value": "5000 mAh" },
+      { "label": "Sistema operativo", "value": "Android 14" },
+      { "label": "Procesador", "value": "Exynos 1480" },
+      { "label": "Conectividad", "value": "5G, WiFi 6, Bluetooth 5.3, NFC" },
+      { "label": "Resistencia", "value": "IP67" }
+    ],
     "category": "Celulares y Smartphones",
     "category_rank": 15,
     "is_bestseller": true
@@ -66,7 +85,9 @@
       "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1599669454699-248893623440?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?w=600&h=600&fit=crop"
     ],
     "color": "Negro",
     "color_options": ["#000000", "#C0C0C0"],
@@ -95,6 +116,20 @@
       "Carga rápida: 3 minutos = 3 horas de reproducción.",
       "Compatibles con asistentes de voz."
     ],
+    "characteristics": [
+      { "label": "Marca", "value": "Sony" },
+      { "label": "Modelo", "value": "WH-1000XM5" },
+      { "label": "Tipo", "value": "Over-ear" },
+      { "label": "Color", "value": "Negro" },
+      { "label": "Cancelación de ruido", "value": "Activa" },
+      { "label": "Duración batería", "value": "30 horas" },
+      { "label": "Conectividad", "value": "Bluetooth 5.2" },
+      { "label": "Carga rápida", "value": "3 min = 3 horas" },
+      { "label": "Asistente de voz", "value": "Alexa, Google Assistant" },
+      { "label": "Peso", "value": "250g" },
+      { "label": "Frecuencia", "value": "4Hz - 40,000Hz" },
+      { "label": "Código", "value": "Hi-Res Audio" }
+    ],
     "category": "Audio",
     "category_rank": 5,
     "is_bestseller": true
@@ -114,7 +149,9 @@
       "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1541807084-5c52b6b92bc8?w=600&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1531297424006-dbfa4ac72da0?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1527434065213-849f5e9607ea?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&h=600&fit=crop"
     ],
     "color": "Plata",
     "seller": {
@@ -142,6 +179,20 @@
       "Windows 11 Home.",
       "Wi-Fi 6 y Bluetooth 5.0."
     ],
+    "characteristics": [
+      { "label": "Marca", "value": "Dell" },
+      { "label": "Modelo", "value": "Inspiron 15 3525" },
+      { "label": "Procesador", "value": "AMD Ryzen 5 5500U" },
+      { "label": "Memoria RAM", "value": "8 GB DDR4" },
+      { "label": "Almacenamiento", "value": "SSD 512GB" },
+      { "label": "Pantalla", "value": "15.6 pulgadas Full HD" },
+      { "label": "Sistema operativo", "value": "Windows 11 Home" },
+      { "label": "Color", "value": "Plata" },
+      { "label": "Wi-Fi", "value": "Wi-Fi 6" },
+      { "label": "Bluetooth", "value": "5.0" },
+      { "label": "Puertos USB", "value": "3 x USB 3.2" },
+      { "label": "Peso", "value": "1.73 kg" }
+    ],
     "category": "Notebooks",
     "category_rank": 45,
     "is_bestseller": false
@@ -163,7 +214,10 @@
       "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=600&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1596627832684-7a2b34220f1f?w=600&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1596627832684-7a2b34220f1f?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=600&h=600&fit=crop"
     ],
     "color": "Space Gray",
     "color_options": ["#4a4a4a", "#c0c0c0"],
@@ -192,6 +246,21 @@
       "Cámara ultra gran angular de 12MP.",
       "Centro de Stage para videollamadas."
     ],
+    "characteristics": [
+      { "label": "Marca", "value": "Apple" },
+      { "label": "Modelo", "value": "iPad Pro 12.9\" M2" },
+      { "label": "Chip", "value": "Apple M2" },
+      { "label": "Capacidad", "value": "256 GB" },
+      { "label": "Conectividad", "value": "WiFi" },
+      { "label": "Color", "value": "Space Gray" },
+      { "label": "Pantalla", "value": "Liquid Retina XDR 12.9\"" },
+      { "label": "Resolución", "value": "2732 x 2048" },
+      { "label": "Cámara principal", "value": "12MP + 10MP" },
+      { "label": "Cámara frontal", "value": "12MP Ultra gran angular" },
+      { "label": "Apple Pencil", "value": "Compatible 2da gen" },
+      { "label": "Face ID", "value": "Sí" },
+      { "label": "Puerto", "value": "USB-C Thunderbolt" }
+    ],
     "category": "Tablets",
     "category_rank": 3,
     "is_bestseller": true
@@ -213,7 +282,10 @@
       "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1592107761705-30a1bbc641e7?w=600&h=600&fit=crop",
       "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=600&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=600&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1605901309584-818e25960a8f?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1592107761705-30a1bbc641e7?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=600&h=600&fit=crop"
     ],
     "color": "Blanco",
     "color_options": ["#ffffff", "#1a1a2e"],
@@ -241,6 +313,21 @@
       "Batería de hasta 9 horas.",
       "Modos de juego: TV, portátil y mesa.",
       "Incluye 2 Joy-Con blancos."
+    ],
+    "characteristics": [
+      { "label": "Marca", "value": "Nintendo" },
+      { "label": "Modelo", "value": "Switch OLED" },
+      { "label": "Almacenamiento", "value": "64 GB" },
+      { "label": "Pantalla", "value": "OLED 7 pulgadas" },
+      { "label": "Resolución", "value": "1280 x 720" },
+      { "label": "Color", "value": "Blanco" },
+      { "label": "Batería", "value": "Hasta 9 horas" },
+      { "label": "Modos de juego", "value": "TV, Portátil, Mesa" },
+      { "label": "Dock", "value": "Con puerto LAN" },
+      { "label": "Joy-Con", "value": "2 incluidos" },
+      { "label": "Conectividad", "value": "WiFi, Bluetooth" },
+      { "label": "Puerto", "value": "USB-C" },
+      { "label": "Audio", "value": "Altavoces estéreo" }
     ],
     "category": "Consolas y Videojuegos",
     "category_rank": 1,

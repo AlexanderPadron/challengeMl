@@ -69,6 +69,21 @@ class Shipping(BaseModel):
     )
 
 
+class Characteristic(BaseModel):
+    """Product characteristic model."""
+
+    label: str = Field(
+        ...,
+        description="Characteristic label",
+        json_schema_extra={"example": "Marca"},
+    )
+    value: str = Field(
+        ...,
+        description="Characteristic value",
+        json_schema_extra={"example": "Samsung"},
+    )
+
+
 class Product(BaseModel):
     """
     Product model representing a product in the MercadoLibre catalog.
@@ -202,6 +217,16 @@ class Product(BaseModel):
         description="Whether product is a bestseller",
         json_schema_extra={"example": True},
     )
+    characteristics: Optional[List[Characteristic]] = Field(
+        None,
+        description="Product characteristics/specifications",
+        json_schema_extra={
+            "example": [
+                {"label": "Marca", "value": "Samsung"},
+                {"label": "Modelo", "value": "Galaxy A55"},
+            ]
+        },
+    )
 
 
 class ProductResponse(BaseModel):
@@ -229,6 +254,7 @@ class ProductResponse(BaseModel):
     category: Optional[str]
     category_rank: Optional[int]
     is_bestseller: Optional[bool]
+    characteristics: Optional[List[dict]]
 
 
 class ErrorDetail(BaseModel):

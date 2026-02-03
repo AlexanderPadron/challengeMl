@@ -1,0 +1,41 @@
+# --- GENERAL & OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# --- PYTHON (Backend) ---
+# Byte-compiled / Optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (Cubre venv en cualquier carpeta)
+venv/
+env/
+.env
+.venv
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Bases de datos locales (Si usas SQLite o el JSON está en gitignore temporalmente)
+*.sqlite3
+# OJO: No ignores data/items.json si es parte de tu entrega fija.
+# Si items.json es dinámico y no quieres guardarlo, descomenta abajo:
+# *.json
+
+# --- NODE / REACT (Frontend) ---
+node_modules/
+dist/
+build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vite
+stats.html

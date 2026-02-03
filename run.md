@@ -14,13 +14,13 @@
 
 **Linux/Mac:**
 ```bash
-cd back
+cd backend
 source venv/bin/activate
 ```
 
 **Windows:**
 ```bash
-cd back
+cd backend
 venv\Scripts\activate
 ```
 
@@ -33,7 +33,6 @@ pip install -r requirements.txt
 ### 3. Ejecutar servidor
 
 ```bash
-cd backend
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
@@ -46,7 +45,7 @@ Deberías ver la documentación Swagger con los endpoints disponibles.
 ### 5. Ejecutar tests
 
 ```bash
-cd back
+cd backend
 source venv/bin/activate
 pytest --cov=app --cov-report=term-missing
 ```
@@ -60,7 +59,7 @@ pytest --cov=app --cov-report=term-missing
 ### 1. Instalar dependencias
 
 ```bash
-cd front
+cd frontend
 pnpm install
 ```
 
@@ -99,15 +98,15 @@ Para trabajar en el proyecto completo, necesitas ejecutar ambos servicios:
 ### Terminal 1 - Backend:
 
 ```bash
-cd /home/alexander/Apps/Develop/challengeMl/back/backend
-source ../venv/bin/activate
+cd challengeMl/backend
+source venv/bin/activate
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 ### Terminal 2 - Frontend:
 
 ```bash
-cd /home/alexander/Apps/Develop/challengeMl/front
+cd challengeMl/frontend
 pnpm dev
 ```
 
@@ -126,7 +125,7 @@ pnpm dev
 
 ### Productos de prueba
 
-Los siguientes IDs están disponibles en el archivo `back/backend/data/items.json`:
+Los siguientes IDs están disponibles en el archivo `backend/data/items.json`:
 
 - `MLA123456789` - Samsung Galaxy A55 5G
 - `MLA987654321` - Sony WH-1000XM5 Auriculares
@@ -140,7 +139,7 @@ Los siguientes IDs están disponibles en el archivo `back/backend/data/items.jso
 
 Asegúrate de activar el entorno virtual antes de ejecutar:
 ```bash
-source back/venv/bin/activate
+source venv/bin/activate
 ```
 
 ### Error de CORS
@@ -151,7 +150,7 @@ El backend ya tiene CORS configurado para permitir todas las origines en desarro
 
 Asegúrate de haber instalado las dependencias:
 ```bash
-cd front
+cd frontend
 pnpm install
 ```
 
@@ -162,7 +161,7 @@ Si el puerto 8000 está en uso, puedes cambiarlo:
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8001
 ```
 
-Y actualizar la URL en el frontend en `front/src/hooks/products/useProduct.ts`:
+Y actualizar la URL en el frontend en `frontend/src/hooks/products/useProduct.ts`:
 ```typescript
 const API_BASE_URL = 'http://localhost:8001';
 ```
@@ -173,28 +172,27 @@ const API_BASE_URL = 'http://localhost:8001';
 
 ```
 challengeMl/
-├── back/
-│   ├── backend/
-│   │   ├── app/
-│   │   │   ├── main.py           # Entry point FastAPI
-│   │   │   ├── models.py         # Modelos Pydantic
-│   │   │   └── repository.py     # Repository pattern
-│   │   ├── data/
-│   │   │   └── items.json        # Datos de productos
-│   │   └── tests/
-│   │       ├── test_api.py       # Tests de API
-│   │       └── test_repository.py # Tests de repository
-│   └── venv/                     # Entorno virtual Python
-├── front/
+├── backend/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   ├── models.py
+│   │   └── repository.py
+│   ├── data/
+│   │   └── items.json
+│   ├── tests/
+│   │   ├── __init__.py
+│   │   ├── test_api.py
+│   │   └── test_repository.py
+│   ├── venv/
+│   └── requirements.txt
+├── frontend/
 │   ├── src/
-│   │   ├── components/           # Componentes React
-│   │   ├── hooks/                # Custom hooks
-│   │   ├── pages/                # Páginas
-│   │   └── test/                 # Tests
 │   ├── package.json
 │   └── vite.config.ts
-├── DOCUMENTATION.md              # Documentación del proyecto
-└── run.md                        # Este archivo
+├── DOCUMENTATION.md       # Documentación técnica
+├── run.md                 # Instrucciones de ejecución
+└── .gitignore
 ```
 
 ---
@@ -205,7 +203,7 @@ challengeMl/
 
 ```bash
 # Activar venv
-source back/venv/bin/activate
+source venv/bin/activate
 
 # Ejecutar tests con cobertura
 pytest --cov=app --cov-report=html

@@ -7,6 +7,8 @@ from fastapi import FastAPI, HTTPException, Request, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
+from typing import List
+
 from app.models import (
     Product,
     ProductResponse,
@@ -80,6 +82,56 @@ async def health_check() -> HealthResponse:
         HealthResponse: Estado actual del servicio
     """
     return HealthResponse(status="healthy", message="Service is running normally")
+
+
+@app.get(
+    "/api/products",
+    response_model=List[ProductResponse],
+    summary="Obtener todos los productos",
+    description="""
+    Obtiene la lista de todos los productos disponibles.
+    
+    - Retorna array con todos los productos
+    """,
+    tags=["Products"],
+    status_code=status.HTTP_200_OK,
+)
+async def get_all_products() -> List[ProductResponse]:
+    """
+    Obtiene todos los productos.
+
+    Returns:
+        List[ProductResponse]: Lista de todos los productos
+    """
+    products = product_repository.get_all()
+
+    return [
+        ProductResponse(
+            id=product.id,
+            title=product.title,
+            price=product.price,
+            original_price=product.original_price,
+            discount=product.discount,
+            currency=product.currency,
+            condition=product.condition,
+            sold_quantity=product.sold_quantity,
+            stock=product.stock,
+            available_quantity=product.available_quantity,
+            rating=product.rating,
+            review_count=product.review_count,
+            images=[str(img) for img in product.images],
+            color=product.color,
+            color_options=product.color_options,
+            seller=product.seller.model_dump(),
+            shipping=product.shipping.model_dump(),
+            description=product.description,
+            features=product.features,
+            category=product.category,
+            category_rank=product.category_rank,
+            is_bestseller=product.is_bestseller,
+        )
+        for product in products
+    ]
 
 
 @app.get(

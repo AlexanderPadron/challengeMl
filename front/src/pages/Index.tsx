@@ -85,7 +85,7 @@ const Index = () => {
         </div>
 
         {/* Related Products */}
-        <RelatedProducts />
+        <RelatedProducts currentProductId={id} />
       </main>
 
       {/* Footer */}

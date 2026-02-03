@@ -13,8 +13,10 @@
     "rating": 4.7,
     "review_count": 210,
     "images": [
-      "https://http2.mlstatic.com/D_NQ_NP_2X_123456-MLA123456789012_456789-F.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_123457-MLA123456789013_456790-F.webp"
+      "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&h=600&fit=crop"
     ],
     "color": "Azul oscuro",
     "color_options": ["#1a1a2e", "#d1d5db", "#581c87"],
@@ -22,7 +24,7 @@
       "id": "SELL123",
       "name": "Samsung",
       "is_official": true,
-      "logo": "https://http2.mlstatic.com/samsung-logo.jpg",
+      "logo": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=100&h=100&fit=crop",
       "sales": "+500mil",
       "followers": "+5mil",
       "products": "+1000",
@@ -61,8 +63,8 @@
     "rating": 4.8,
     "review_count": 450,
     "images": [
-      "https://http2.mlstatic.com/D_NQ_NP_2X_987654-MLA987654321098_765432-F.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_987655-MLA987654321099_765433-F.webp"
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&h=600&fit=crop"
     ],
     "color": "Negro",
     "color_options": ["#000000", "#C0C0C0"],
@@ -70,7 +72,7 @@
       "id": "SELL456",
       "name": "Sony Store Oficial",
       "is_official": true,
-      "logo": "https://http2.mlstatic.com/sony-logo.jpg",
+      "logo": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=100&h=100&fit=crop",
       "sales": "+200mil",
       "followers": "+10mil",
       "products": "+500",
@@ -107,14 +109,14 @@
     "rating": 4.5,
     "review_count": 120,
     "images": [
-      "https://http2.mlstatic.com/D_NQ_NP_2X_555666-MLA555666777888_999000-F.webp"
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&h=600&fit=crop"
     ],
     "color": "Plata",
     "seller": {
       "id": "SELL789",
       "name": "Dell Computación",
       "is_official": false,
-      "logo": "https://http2.mlstatic.com/dell-logo.jpg",
+      "logo": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=100&h=100&fit=crop",
       "sales": "+50mil",
       "followers": "+2mil",
       "products": "+200",

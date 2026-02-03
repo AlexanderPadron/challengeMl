@@ -8,6 +8,8 @@ import {
   ProductSkeleton,
   ErrorState,
 } from '@/components/product';
+import RelatedProducts from '@/components/RelatedProducts';
+import ProductCharacteristics from '@/components/ProductCharacteristics';
 import { useProduct } from '@/hooks/products';
 
 const Index = () => {
@@ -78,8 +80,12 @@ const Index = () => {
         <div className="mt-6 bg-card rounded-lg">
           <div className="p-6 md:p-8">
             <ProductDescription product={product} />
+            <ProductCharacteristics />
           </div>
         </div>
+
+        {/* Related Products */}
+        <RelatedProducts />
       </main>
 
       {/* Footer */}

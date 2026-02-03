@@ -1,5 +1,6 @@
 import { useParams } from 'react-router-dom';
 import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 import {
   ProductGallery,
   ProductInfo,
@@ -64,12 +65,7 @@ const Index = () => {
           <RelatedProducts currentProductId={id} />
         </main>
 
-        {/* Footer */}
-        <footer className="mt-12 py-8 bg-card border-t border-border">
-          <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-            <p>© 2026 Demo Store. Este es un diseño de demostración inspirado en MercadoLibre.</p>
-          </div>
-        </footer>
+        <Footer />
       </div>
     );
   }
@@ -131,12 +127,7 @@ const Index = () => {
         <RelatedProducts currentProductId={id} />
       </main>
 
-      {/* Footer */}
-      <footer className="mt-12 py-8 bg-card border-t border-border">
-        <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          <p>© 2026 Demo Store. Este es un diseño de demostración inspirado en MercadoLibre.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 };

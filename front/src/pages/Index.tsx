@@ -22,12 +22,55 @@ const Index = () => {
     return <ProductSkeleton />;
   }
 
+  // Si hay error o no hay producto, mostrar mensaje de error + productos relacionados
   if (error || !product) {
     return (
-      <ErrorState
-        message="No pudimos cargar el producto. Por favor, intenta nuevamente."
-        onRetry={() => window.location.reload()}
-      />
+      <div className="min-h-screen bg-background">
+        <Header />
+        
+        <main className="container mx-auto px-4 py-4">
+          {/* Mensaje de error */}
+          <div className="bg-card rounded-lg border border-border p-8 mb-8 text-center">
+            <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-red-50 flex items-center justify-center">
+              <svg
+                className="w-8 h-8 text-red-500"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                />
+              </svg>
+            </div>
+            
+            <h2 className="text-xl font-semibold text-foreground mb-2">
+              ¡Ups! Algo salió mal
+            </h2>
+            
+            <p className="text-muted-foreground mb-4">
+              No pudimos cargar el producto que buscas.
+            </p>
+            
+            <p className="text-sm text-muted-foreground">
+              Pero no te preocupes, aquí tienes otros productos que podrían interesarte:
+            </p>
+          </div>
+
+          {/* Productos relacionados */}
+          <RelatedProducts currentProductId={id} />
+        </main>
+
+        {/* Footer */}
+        <footer className="mt-12 py-8 bg-card border-t border-border">
+          <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
+            <p>© 2024 Demo Store. Este es un diseño de demostración inspirado en MercadoLibre.</p>
+          </div>
+        </footer>
+      </div>
     );
   }
 

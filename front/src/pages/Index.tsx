@@ -80,7 +80,7 @@ const Index = () => {
         <div className="mt-6 bg-card rounded-lg">
           <div className="p-6 md:p-8">
             <ProductDescription product={product} />
-            <ProductCharacteristics />
+            <ProductCharacteristics product={product} />
           </div>
         </div>
 

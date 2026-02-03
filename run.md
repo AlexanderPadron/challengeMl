@@ -2,9 +2,9 @@
 
 ## Prerrequisitos
 
-- Python 3.11+
+- Python 3.13+
 - Node.js 18+
-- pnpm (recomendado) o npm/yarn
+- npm (recomendado) o npm/yarn
 
 ---
 
@@ -15,12 +15,14 @@
 **Linux/Mac:**
 ```bash
 cd backend
+python -m venv venv
 source venv/bin/activate
 ```
 
 **Windows:**
 ```bash
 cd backend
+python -m venv venv
 venv\Scripts\activate
 ```
 
@@ -60,13 +62,13 @@ pytest --cov=app --cov-report=term-missing
 
 ```bash
 cd frontend
-pnpm install
+npm install
 ```
 
 ### 2. Ejecutar en modo desarrollo
 
 ```bash
-pnpm dev
+npm dev
 ```
 
 ### 3. Abrir en navegador
@@ -78,13 +80,13 @@ Deberías ver la página de detalle del producto con datos del backend.
 ### 4. Ejecutar tests
 
 ```bash
-pnpm test
+npm test
 ```
 
 ### 5. Build para producción
 
 ```bash
-pnpm build
+npm build
 ```
 
 Los archivos de producción se generarán en la carpeta `dist/`.
@@ -107,7 +109,7 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 ```bash
 cd challengeMl/frontend
-pnpm dev
+npm dev
 ```
 
 ---
@@ -151,7 +153,7 @@ El backend ya tiene CORS configurado para permitir todas las origines en desarro
 Asegúrate de haber instalado las dependencias:
 ```bash
 cd frontend
-pnpm install
+npm install
 ```
 
 ### Puerto 8000 ocupado
@@ -216,20 +218,20 @@ uvicorn app.main:app --reload --log-level debug
 
 ```bash
 # Instalar dependencias
-pnpm install
+npm install
 
 # Modo desarrollo
-pnpm dev
+npm dev
 
 # Tests en modo watch
-pnpm test:watch
+npm test:watch
 
 # Linting
-pnpm lint
+npm lint
 
 # Build producción
-pnpm build
+npm build
 
 # Preview del build
-pnpm preview
+npm preview
 ```

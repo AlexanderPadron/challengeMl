@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Product, ProductResponse } from './types';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://192.168.25.3:8000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
 // Mock data como fallback
 const mockProduct: Product = {

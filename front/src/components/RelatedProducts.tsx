@@ -25,7 +25,7 @@ const RelatedProducts = ({ currentProductId }: RelatedProductsProps) => {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const response = await fetch('http://192.168.25.3:8000/api/products');
+        const response = await fetch('http://localhost:8000/api/products');
         if (response.ok) {
           const data = await response.json();
           // Filtrar el producto actual

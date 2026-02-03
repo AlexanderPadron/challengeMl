@@ -72,7 +72,7 @@ pnpm dev
 
 ### 3. Abrir en navegador
 
-Visitar: http://localhost:5173
+Visitar: http://localhost:4500
 
 Deberías ver la página de detalle del producto con datos del backend.
 

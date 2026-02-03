@@ -60,7 +60,7 @@
 - Tests para modelos Pydantic (validaciones)
 - Tests de integración con pytest-bdd usando Gherkin
 
-**Resultado**: 96% de cobertura alcanzada, superando el requisito mínimo.
+**Resultado**: 95% de cobertura alcanzada, superando el requisito mínimo.
 
 ### Desafío 2: Mock data vs API real
 **Problema**: Durante desarrollo se necesita trabajar sin el backend levantado, pero en producción debe conectar con el API real.
@@ -86,7 +86,6 @@
 - Estados de error en el hook useProduct
 - Componente ErrorState para mostrar mensajes amigables
 - Estados de loading con skeleton screens
-- Fallback a datos mock cuando el API falla
 
 ## 4. Estructura de Datos
 
@@ -179,11 +178,11 @@
 
 ### Manejo de Errores
 - Mensajes claros y amigables
-- Opción de reintentar
 - No mostrar errores técnicos al usuario final
+- Mostrar opciones de otros productos
 
 ### Inspiración Visual
-- Diseño inspirado en MercadoLibre Argentina
+- Diseño inspirado en MercadoLibre Chile
 - Paleta de colores: Amarillo (#FFE600) como color primario
 - Tipografía legible y jerarquía visual clara
 - Espaciado consistente (sistema de 4px)

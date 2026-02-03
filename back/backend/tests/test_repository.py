@@ -161,7 +161,7 @@ class TestProductRepository:
         repo = ProductRepository()
 
         # Should load from data/items.json
-        assert len(repo.get_all()) == 3  # 3 products in the default file
+        assert len(repo.get_all()) == 5  # 5 products in the default file
         assert repo.get_by_id("MLA123456789") is not None
 
     def test_product_model_creation(self):

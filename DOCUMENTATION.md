@@ -37,6 +37,18 @@
 4. Los datos se transforman y devuelven al frontend
 5. El frontend renderiza los componentes con los datos recibidos
 
+### Endpoints API
+- `GET /api/products` - Obtiene todos los productos
+- `GET /api/products/{product_id}` - Obtiene un producto específico
+- `GET /health` - Health check del servicio
+
+### Productos Disponibles
+- **MLA123456789** - Samsung Galaxy A55 5G
+- **MLA987654321** - Sony WH-1000XM5
+- **MLA555666777** - Dell Inspiron 15
+- **MLA111222333** - iPad Pro 12.9 M2
+- **MLA444555666** - Nintendo Switch OLED
+
 ## 3. Desafíos Enfrentados y Soluciones
 
 ### Desafío 1: Cobertura de tests >80%
@@ -102,7 +114,11 @@
   "features": List[str],        # Características/bullet points
   "category": Optional[str],
   "category_rank": Optional[int],
-  "is_bestseller": Optional[bool]
+  "is_bestseller": Optional[bool],
+  "characteristics": List[{      # Especificaciones técnicas
+    "label": str,
+    "value": str
+  }]
 }
 ```
 
